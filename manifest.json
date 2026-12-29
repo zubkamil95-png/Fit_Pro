@@ -1,0 +1,9 @@
+{
+  "name": "FitPro – Twój dziennik formy",
+  "short_name": "FitPro",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f7fd",
+  "theme_color": "#1769d2",
+  "icons": []
+}
